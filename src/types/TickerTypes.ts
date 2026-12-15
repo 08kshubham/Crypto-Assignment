@@ -1,0 +1,53 @@
+export interface Ticker {
+  turnover_usd: number;
+  underlying_asset_symbol: string;
+  oi_value_usd: string;
+  size: number;
+  timestamp: number;
+  open: number;
+  mark_price: string;
+  symbol: string;
+  oi: string;
+  spot_price: string;
+  close: number;
+  contract_type: string;
+  contract_value: string;
+  description: string;
+  funding_rate: string;
+  greeks: null;
+  high: number;
+  leverage: number;
+  low: number;
+  ltp_change_24h: string;
+  mark_basis: string;
+  mark_change_24h: string;
+  oi_change_usd_6h: string;
+  oi_contracts: string;
+  oi_value: string;
+  oi_value_symbol: string;
+  price_band: {
+    lower_limit: string;
+    upper_limit: string;
+  };
+  product_id: number;
+  product_trading_status: string;
+  quotes: {
+    ask_iv: null;
+    ask_size: string;
+    best_ask: string;
+    best_bid: string;
+    bid_iv: null;
+    bid_size: string;
+    impact_mid_price: null;
+    mark_iv: string;
+  };
+  sort_priority: number;
+  tags: string[];
+  tick_size: string;
+  time: string;
+  top_tag: string;
+  turnover: number;
+  turnover_symbol: string;
+  type: 'v2/ticker';
+  volume: number;
+}
